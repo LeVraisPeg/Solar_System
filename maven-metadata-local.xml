@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata>
+  <groupId>fr.univtln.pegliasco.project</groupId>
+  <artifactId>Solar_System</artifactId>
+  <versioning>
+    <versions>
+      <version>1.0-SNAPSHOT</version>
+    </versions>
+    <lastUpdated>20250302032631</lastUpdated>
+  </versioning>
+</metadata>
